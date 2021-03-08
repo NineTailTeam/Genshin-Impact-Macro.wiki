@@ -1,0 +1,15 @@
+Index:
+
+* Combat:
+     Dragon Strike:
+         1. Noelle: https://github.com/NineTailTeam/Genshin-Impact-Macro/tree/main/Combat/Noelle/Dragon%20Strike
+         2. Xinyan: https://github.com/NineTailTeam/Genshin-Impact-Macro/tree/main/Combat/Xinyan/Dragon%20Strike
+         3. Beidou: https://github.com/NineTailTeam/Genshin-Impact-Macro/tree/main/Combat/Beidou/Dragon%20Strike
+         4. Chongyun: https://github.com/NineTailTeam/Genshin-Impact-Macro/tree/main/Combat/Chongyun/Dragon%20Strike
+         5. Razor: https://github.com/NineTailTeam/Genshin-Impact-Macro/tree/main/Combat/Razor/Dragon%20Strike
+      
+     Double Skill: 
+         1. Keqing: https://github.com/NineTailTeam/Genshin-Impact-Macro/tree/main/Combat/Keqing/Double%20E
+
+
+     
