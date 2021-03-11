@@ -11,5 +11,10 @@ Index:
      Double Skill: 
          1. Keqing: https://github.com/NineTailTeam/Genshin-Impact-Macro/tree/main/Combat/Keqing/Double%20E
 
+     Machine Gun:
+         1. Amber: https://github.com/NineTailTeam/Genshin-Impact-Macro/tree/main/Combat/Amber/RAR
+         2. Fischl:https://github.com/NineTailTeam/Genshin-Impact-Macro/tree/main/Combat/Fischl/RAR
+         3. Ganyu:https://github.com/NineTailTeam/Genshin-Impact-Macro/tree/main/Combat/Ganyu/RAR
+         
 
      
