@@ -8,7 +8,7 @@ Index:
          4. Chongyun: https://github.com/NineTailTeam/Genshin-Impact-Macro/tree/main/Combat/Chongyun/Dragon%20Strike
          5. Razor: https://github.com/NineTailTeam/Genshin-Impact-Macro/tree/main/Combat/Razor/Dragon%20Strike
       
-     Double Skill: 
+     Double Skill (PATCHED): 
          1. Keqing: https://github.com/NineTailTeam/Genshin-Impact-Macro/tree/main/Combat/Keqing/Double%20E
 
      Machine Gun:
